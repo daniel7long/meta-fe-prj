@@ -3,6 +3,11 @@
 Capstone project for the Meta Front-End Developer course. A responsive React web app for the
 Little Lemon restaurant (Chicago) with a homepage and an online table-reservation feature.
 
+## Live site
+
+**https://little-lemon-vert.vercel.app** - hosted on Vercel and redeployed automatically on every
+push to `main`.
+
 ## Features
 
 - **Homepage**: navigation bar, hero with a "Reserve a Table" call to action, horizontally
